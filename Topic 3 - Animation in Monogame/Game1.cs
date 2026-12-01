@@ -138,7 +138,7 @@ namespace Topic_3___Animation_in_Monogame
             {
                 tribbleOrangeRect.X = -tribbleOrangeRect.Width;
                 tribbleCoo.Play();
-
+            }
             else if (tribbleOrangeRect.Right < 0)
             {
                 tribbleOrangeRect.X = window.Width;
