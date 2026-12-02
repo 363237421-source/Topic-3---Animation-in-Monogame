@@ -62,12 +62,12 @@ namespace Topic_3___Animation_in_Monogame
             tribbleGreyRect = new Rectangle(rng.Next(window.Width - tribbleSize), rng.Next(window.Height - tribbleSize), tribbleSize, tribbleSize);
             tribbleSize = rng.Next(50, 101);
 
-            tribbleBrownRect = new Rectangle(rng.Next(window.Width - tribbleSize), rng.Next(window.Height), tribbleSize, tribbleSize);
+            tribbleBrownRect = new Rectangle(rng.Next(window.Width - tribbleSize), rng.Next(window.Height - tribbleSize), tribbleSize, tribbleSize);
 
             tribbleSize = rng.Next(50, 101);
-            tribbleCreamRect = new Rectangle(rng.Next(window.Width - tribbleSize), rng.Next(window.Height), tribbleSize, tribbleSize);
+            tribbleCreamRect = new Rectangle(rng.Next(window.Width - tribbleSize), rng.Next(window.Height - tribbleSize), tribbleSize, tribbleSize);
             tribbleSize = rng.Next(50, 101);
-            tribbleOrangeRect = new Rectangle(rng.Next(window.Width - tribbleSize), rng.Next(window.Height), tribbleSize, tribbleSize);
+            tribbleOrangeRect = new Rectangle(rng.Next(window.Width - tribbleSize), rng.Next(window.Height - tribbleSize), tribbleSize, tribbleSize);
             base.Initialize();
         }
 
@@ -136,7 +136,7 @@ namespace Topic_3___Animation_in_Monogame
             tribbleOrangeRect.X += (int)tribbleOrangeSpeed.X;
             if (tribbleOrangeRect.Left > window.Width)
             {
-                tribbleOrangeRect.X = -tribbleOrangeRect.Width;
+                 tribbleOrangeRect.X = -tribbleOrangeRect.Width;
                 tribbleCoo.Play();
             }
             else if (tribbleOrangeRect.Right < 0)
